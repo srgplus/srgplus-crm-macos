@@ -6,6 +6,19 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.32 (202612010509)</title>
+      <pubDate>Tue, 01 Dec 2026 05:16:03 +0000</pubDate>
+      <sparkle:version>202612010509</sparkle:version>
+      <sparkle:shortVersionString>1.0.32</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Forms and booking pages: a new "Ask for consent" box for calls, next to the texts box.
+- Group pages: a Texts switch, so a group can send its own "You are registered", reminder and "We are live" texts.
+- Settings > Phone Numbers: set up a second texting campaign for Owners and Admins.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.32-202612010509/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="qXvMzTytALjj5KqmU0whh/iSzYt3ZGA46oXlCTuKnrChYp00payrWmbb7lQ+59FKqjR71Dn4JvDUNiX0VsAmDQ==" length="46938828" />
+    </item>
+    <item>
       <title>1.0.31 (202612010355)</title>
       <pubDate>Tue, 01 Dec 2026 04:01:24 +0000</pubDate>
       <sparkle:version>202612010355</sparkle:version>
