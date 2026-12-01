@@ -6,6 +6,17 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.31 (202612010355)</title>
+      <pubDate>Tue, 01 Dec 2026 04:01:24 +0000</pubDate>
+      <sparkle:version>202612010355</sparkle:version>
+      <sparkle:shortVersionString>1.0.31</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Contact card: Do Not Disturb › Calls › AI assistant shows whether the person agreed to calls from an AI assistant, and you can change it.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.31-202612010355/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="aYkqwgRpCj4NVENcLestYG/mKWGtXLEPy98kJAWQ0yNCCco+GeErHbquGUVREAjplr2/9d7XK691asq8nJFABg==" length="46747026" />
+    </item>
+    <item>
       <title>1.0.30 (202612010141)</title>
       <pubDate>Tue, 01 Dec 2026 01:48:11 +0000</pubDate>
       <sparkle:version>202612010141</sparkle:version>
