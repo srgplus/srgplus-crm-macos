@@ -6,6 +6,21 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.33 (202612012129)</title>
+      <pubDate>Tue, 01 Dec 2026 21:37:53 +0000</pubDate>
+      <sparkle:version>202612012129</sparkle:version>
+      <sparkle:shortVersionString>1.0.33</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- A contact's type is now a switch at the top of their card, next to Owner and Followers, with its own colour: Lead blue, Prospect orange, Customer green, Vendor purple.
+- The contacts list shows each person's type with its colour; the board and the table do too.
+- The contacts table shows Email and Phone, the owner's picture, and a Deals column: click a deal to open it. The columns you choose are kept.
+- A deal's card shows People and Company as two groups.
+- A person's Deals group is always there, with «+» to add a deal even when they have none yet.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.33-202612012129/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="sVQr7KtpNxtuSCUEm7BEH5FtH20zkZ3WXm01jLByT3ZiAyLyic/oQn5axI870Z/2rDMOmFSYO4AHzWdvXkhCAg==" length="47538667" />
+    </item>
+    <item>
       <title>1.0.32 (202612010509)</title>
       <pubDate>Tue, 01 Dec 2026 05:16:03 +0000</pubDate>
       <sparkle:version>202612010509</sparkle:version>
