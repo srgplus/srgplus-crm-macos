@@ -6,6 +6,18 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.30 (202612010141)</title>
+      <pubDate>Tue, 01 Dec 2026 01:48:11 +0000</pubDate>
+      <sparkle:version>202612010141</sparkle:version>
+      <sparkle:shortVersionString>1.0.30</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- **Every answer of a sent form.** A form in a person's feed shows its first answers and **Show All Answers**, which opens every answer in full, with the date and the page it came from.
+- **Forms** on a person's page, under Appointments: each form they sent, with its date and how many answers. Tap one to read it.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.30-202612010141/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="1oPa/wRKXmsP8xSmAZeO+2WHuu8hyrxw8A/QPj6IEsH4CBsa+DJeO7wvz6SzXuLbyeBacar4g4E/dJXG7XSHBQ==" length="46749012" />
+    </item>
+    <item>
       <title>1.0.29 (202611292011)</title>
       <pubDate>Sun, 29 Nov 2026 20:18:08 +0000</pubDate>
       <sparkle:version>202611292011</sparkle:version>
