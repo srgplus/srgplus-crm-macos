@@ -6,6 +6,19 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.35 (202612022152)</title>
+      <pubDate>Wed, 02 Dec 2026 22:04:10 +0000</pubDate>
+      <sparkle:version>202612022152</sparkle:version>
+      <sparkle:shortVersionString>1.0.35</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- **Company calendar.** Connect your business's shared Google Calendar (such as join@) in Settings › Calendar, or make one that is already connected the company calendar. The Owner and Admins manage it, and everyone sees its events.
+- **Calendar filter.** The sidebar now groups your own team, people shared by a partner (hidden until you tick them) and each booking page, so you can show only the bookings you need.
+- **Team in Settings › Calendar** lists your own people; people from a partner are listed apart.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.35-202612022152/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="noBwaxsaJJk6OC5gmCWpcmnS9G63Ir1eLjKExROPgYWZl87aks5ZhPd7kg+EP/G6X6PnMkAWlt3hox1lrMkDCQ==" length="47148003" />
+    </item>
+    <item>
       <title>1.0.34 (202612020426)</title>
       <pubDate>Wed, 02 Dec 2026 04:37:29 +0000</pubDate>
       <sparkle:version>202612020426</sparkle:version>
