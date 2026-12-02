@@ -6,6 +6,19 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.34 (202612020426)</title>
+      <pubDate>Wed, 02 Dec 2026 04:37:29 +0000</pubDate>
+      <sparkle:version>202612020426</sparkle:version>
+      <sparkle:shortVersionString>1.0.34</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Smart lists: «Last meeting status» now picks the kind of meeting (any meeting, One-on-one, Group, or one booking page) and several statuses at once (is any of, is none of). Group registrations count: Registered, Joined.
+- Pipeline stages: a stage's meeting status can be for One-on-one calls, Group registrations or one booking page. Webinar columns (Registered, Joined, No-show) and call columns now sit on one board, and registrations move their deals by themselves.
+- Settings › Pipelines shows which meetings each stage is for («Joined · Live session», «Showed · One-on-one»).
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.34-202612020426/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="Vxc0/wpF0RyqQF7K25+iDuJ7AhE+Pl2XbtQE/jQPTH9FhW08BUO86z4ubMPGGaxVZJTQV1TKlhcr/XWLn3U8Dg==" length="47046745" />
+    </item>
+    <item>
       <title>1.0.33 (202612012129)</title>
       <pubDate>Tue, 01 Dec 2026 21:37:53 +0000</pubDate>
       <sparkle:version>202612012129</sparkle:version>
