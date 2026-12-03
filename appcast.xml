@@ -6,6 +6,19 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.38 (202612030517)</title>
+      <pubDate>Thu, 03 Dec 2026 05:28:58 +0000</pubDate>
+      <sparkle:version>202612030517</sparkle:version>
+      <sparkle:shortVersionString>1.0.38</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- **Clearer sign-in.** When no other SRG+ app is signed in on this Mac, the sign-in card now says «Email me a code» or «Text me a code» instead of «Continue as …».
+- **Calendar.** The chosen day's colour stays inside its cell in the month view.
+- Small fixes.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.38-202612030517/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="p4E/Ct4ixzY4BPiuEjheybeONrg3uvI2Ww6DluRuSzt3i6E5Rqs0j/RxY/sx9q9pQwCsxtkVVomPDR3pFzj2Dw==" length="48044140" />
+    </item>
+    <item>
       <title>1.0.37 (202612030223)</title>
       <pubDate>Thu, 03 Dec 2026 02:36:59 +0000</pubDate>
       <sparkle:version>202612030223</sparkle:version>
