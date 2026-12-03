@@ -6,6 +6,19 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.39 (202612032156)</title>
+      <pubDate>Thu, 03 Dec 2026 22:03:50 +0000</pubDate>
+      <sparkle:version>202612032156</sparkle:version>
+      <sparkle:shortVersionString>1.0.39</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- **Calendar.** Tick a booking page to see its bookings, whoever they are booked with. Untick it to hide them.
+- **Review.** Rows look like Reminders: no lines between them, a little tighter.
+- Small fixes.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.39-202612032156/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="JuJJ+lmOLoR5vQqHncYNTnhPWx/JD/J7Mdb231KrrqibJKB899bN4mlqea7fkM0ydag6BgfhhvFbCEs8y++hBw==" length="48045753" />
+    </item>
+    <item>
       <title>1.0.38 (202612030517)</title>
       <pubDate>Thu, 03 Dec 2026 05:28:58 +0000</pubDate>
       <sparkle:version>202612030517</sparkle:version>
