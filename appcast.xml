@@ -6,6 +6,19 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.37 (202612030223)</title>
+      <pubDate>Thu, 03 Dec 2026 02:36:59 +0000</pubDate>
+      <sparkle:version>202612030223</sparkle:version>
+      <sparkle:shortVersionString>1.0.37</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- **One sign-in for every SRG+ app.** If you already use SRG+ on this Mac, the CRM offers «Continue as <your name>»: no code to type. Signing out of the CRM keeps your other SRG+ apps signed in.
+- **Email costs on your balance.** The «Paid usage» line now also covers emails.
+- Small fixes.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.37-202612030223/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="NQUpqIx+0e9N0S0glxYXTAtJzJhko1mSs3CeRb5YgLzdV2gRIEFoTgjhrIgx+N0YK0IcNWZ0fBewz0cA9XLzDg==" length="48027319" />
+    </item>
+    <item>
       <title>1.0.36 (202612030053)</title>
       <pubDate>Thu, 03 Dec 2026 01:00:58 +0000</pubDate>
       <sparkle:version>202612030053</sparkle:version>
