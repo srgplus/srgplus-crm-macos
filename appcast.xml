@@ -6,6 +6,19 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.43 (202612041416)</title>
+      <pubDate>Fri, 04 Dec 2026 14:22:41 +0000</pubDate>
+      <sparkle:version>202612041416</sparkle:version>
+      <sparkle:shortVersionString>1.0.43</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- **Catalog:** your products as a gallery with their pictures, from the cheapest price.
+- **Plans:** every product shows its plans (one-time, monthly, credits, bundles); add or change one in the new plan editor.
+- **Out of stock:** each plan can keep selling when it runs out, as on Shopify.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.43-202612041416/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="Pa0YD380SA2UkpYs8WaLcoiuhX18PT7lVnNzIGHmbIDSdfOymzdKBL3CDpU70j+8kKC8R+HE2fFIfLhUrQJLBw==" length="48590617" />
+    </item>
+    <item>
       <title>1.0.42 (202612040800)</title>
       <pubDate>Fri, 04 Dec 2026 08:08:44 +0000</pubDate>
       <sparkle:version>202612040800</sparkle:version>
