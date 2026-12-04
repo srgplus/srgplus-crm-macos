@@ -6,6 +6,19 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.41 (202612040049)</title>
+      <pubDate>Fri, 04 Dec 2026 00:56:24 +0000</pubDate>
+      <sparkle:version>202612040049</sparkle:version>
+      <sparkle:shortVersionString>1.0.41</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Contact types are yours now: rename them, add your own, pick a colour (Settings › Contacts › Types, or «Edit Types…» in a person's type menu).
+- A pipeline stage can set the person's type: choose it in the stage's settings, and a deal that reaches the stage sets its contact's type.
+- The type menu shows each type's colour.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.41-202612040049/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="5KZs4B6Rhc9BmDKQnFEKjNdzBh5pNmQU6+zaK0icGozKlV4hl82FCEsNBx/kGn4md8vRiT3DTt21oiZeTroMDQ==" length="48228387" />
+    </item>
+    <item>
       <title>1.0.40 (202612040024)</title>
       <pubDate>Fri, 04 Dec 2026 00:33:02 +0000</pubDate>
       <sparkle:version>202612040024</sparkle:version>
