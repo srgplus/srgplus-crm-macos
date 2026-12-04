@@ -6,6 +6,18 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.42 (202612040800)</title>
+      <pubDate>Fri, 04 Dec 2026 08:08:44 +0000</pubDate>
+      <sparkle:version>202612040800</sparkle:version>
+      <sparkle:shortVersionString>1.0.42</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- **Test calls.** Settings › Calls › Test Numbers: add your own phone and type the code we text you. An AI agent can then call it for a test at any hour. Recent test calls show there with a Test badge.
+- **Manage in SRG+ Connect** no longer closes the app.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.42-202612040800/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="760TQH8RHds08HJhgs5qmnrfaixr2KZXnxNbnA9KEXudwkYySkloW0rY4BMR6JF52rvV2wWqnK+aZg+NOExpDg==" length="48350434" />
+    </item>
+    <item>
       <title>1.0.41 (202612040049)</title>
       <pubDate>Fri, 04 Dec 2026 00:56:24 +0000</pubDate>
       <sparkle:version>202612040049</sparkle:version>
