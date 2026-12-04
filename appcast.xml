@@ -6,6 +6,18 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.40 (202612040024)</title>
+      <pubDate>Fri, 04 Dec 2026 00:33:02 +0000</pubDate>
+      <sparkle:version>202612040024</sparkle:version>
+      <sparkle:shortVersionString>1.0.40</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- A contact's activity opens at once: the people next to the one you open are read ahead.
+- Fewer waits when the server is busy.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.40-202612040024/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="xxsvDh2ENu3nWt0/46YZxSnCyKZgwzF9++20RCye6XgIbCbjGIOu/CIhnn+qjGyQXtIJRFyXHZ5DvFwQuUniBw==" length="48056285" />
+    </item>
+    <item>
       <title>1.0.39 (202612032156)</title>
       <pubDate>Thu, 03 Dec 2026 22:03:50 +0000</pubDate>
       <sparkle:version>202612032156</sparkle:version>
