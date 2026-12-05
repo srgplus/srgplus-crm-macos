@@ -6,6 +6,18 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.44 (202612052041)</title>
+      <pubDate>Sat, 05 Dec 2026 20:48:07 +0000</pubDate>
+      <sparkle:version>202612052041</sparkle:version>
+      <sparkle:shortVersionString>1.0.44</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Pictures and files go with your emails again: a screenshot pasted into the text or a file added with Attach now uploads and sends.
+- If a file cannot upload, the app says which one.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.44-202612052041/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="QgRatLIRtTDhz/mSG/aMdhsyOVM6Xi+fj+VoLQIyTi3wqF4L9X8Hz4Xm1oacFnwL+BJcYKq2qWC/NBEKGTqyDw==" length="48590180" />
+    </item>
+    <item>
       <title>1.0.43 (202612041416)</title>
       <pubDate>Fri, 04 Dec 2026 14:22:41 +0000</pubDate>
       <sparkle:version>202612041416</sparkle:version>
