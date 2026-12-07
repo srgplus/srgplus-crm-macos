@@ -6,6 +6,19 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.46 (202612072015)</title>
+      <pubDate>Mon, 07 Dec 2026 20:21:43 +0000</pubDate>
+      <sparkle:version>202612072015</sparkle:version>
+      <sparkle:shortVersionString>1.0.46</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- **Test Numbers has its own page in Settings.** Add any phone and it is ready at once: no code by text.
+- AI agents can add a test number themselves for a test call.
+- Each number shows who added it, a person or an agent, and when. The Owner and Admins see every number and remove any.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.46-202612072015/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="gkdvZzJP87TUIlCg+IMtYKEfGw7pCzeGQbrFfAxeqAFSXLn1UW0+Vr0ByE/v2eaYTDNrqtMosxLO8gy5fShQBQ==" length="48579200" />
+    </item>
+    <item>
       <title>1.0.45 (202612070442)</title>
       <pubDate>Mon, 07 Dec 2026 04:51:23 +0000</pubDate>
       <sparkle:version>202612070442</sparkle:version>
