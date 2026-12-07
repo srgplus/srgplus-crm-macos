@@ -6,6 +6,18 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.45 (202612070442)</title>
+      <pubDate>Mon, 07 Dec 2026 04:51:23 +0000</pubDate>
+      <sparkle:version>202612070442</sparkle:version>
+      <sparkle:shortVersionString>1.0.45</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Texts: a reply to a text now goes from the number the contact texted.
+- Texting registration: the Review step shows what the next Submit really takes (after a refusal: $15, reviewed in 5 to 10 business days).
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.45-202612070442/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="VbO6n6DEv67sbnxmE2DvuPs2L4Jq0V8V2my9R83GY/8MI2sbmFLCuaWElIIyYtlPDuZSRzqfHJvtOLhUpIJhAA==" length="48600972" />
+    </item>
+    <item>
       <title>1.0.44 (202612052041)</title>
       <pubDate>Sat, 05 Dec 2026 20:48:07 +0000</pubDate>
       <sparkle:version>202612052041</sparkle:version>
