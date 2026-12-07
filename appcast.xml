@@ -6,6 +6,19 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.48 (202612072316)</title>
+      <pubDate>Mon, 07 Dec 2026 23:24:52 +0000</pubDate>
+      <sparkle:version>202612072316</sparkle:version>
+      <sparkle:shortVersionString>1.0.48</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- A call's recording now has a player under it: drag to any moment, jump 15 seconds back or on, and play at 1.25×, 1.5×, 1.75× or 2×. The speed you pick stays for the next recordings.
+- An email now opens in a window of its own, so you can keep working in the CRM while it is open.
+- Reply, Reply All and Forward sit next to the date in the email header, as in Mail.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.48-202612072316/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="ZOBBZgOYIm+yhcuBI3W2Lnchxn88vYHKA0Wb8OY+rdOgrq1i1ZqAzF/3YVwakQF6yv8JXBgIBPvFLFmAgsiGCQ==" length="48643202" />
+    </item>
+    <item>
       <title>1.0.47 (202612072304)</title>
       <pubDate>Mon, 07 Dec 2026 23:15:21 +0000</pubDate>
       <sparkle:version>202612072304</sparkle:version>
