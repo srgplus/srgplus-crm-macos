@@ -6,6 +6,19 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.52 (202612080537)</title>
+      <pubDate>Tue, 08 Dec 2026 05:44:34 +0000</pubDate>
+      <sparkle:version>202612080537</sparkle:version>
+      <sparkle:shortVersionString>1.0.52</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Photos, videos and files on a deal: the Attachments group on the deal shows Media (All Media by day) and Files, and its + adds files.
+- A deal's card on the board shows its newest photo on top.
+- Settings › Integrations: choose the SRG+ profile whose Drive keeps the files of every deal.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.52-202612080537/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="QROHyqQ+qEc9sVhkAwJ2Nsmgns7XoVS5ikMKOSiQpQxpBz/Z0eJ34yVqFIPjKwIX/Ke1ov5dZ0E7vaiflv5eBg==" length="49480933" />
+    </item>
+    <item>
       <title>1.0.51 (202612080455)</title>
       <pubDate>Tue, 08 Dec 2026 05:03:35 +0000</pubDate>
       <sparkle:version>202612080455</sparkle:version>
