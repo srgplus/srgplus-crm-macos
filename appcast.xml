@@ -6,6 +6,19 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.49 (202612080353)</title>
+      <pubDate>Tue, 08 Dec 2026 04:00:27 +0000</pubDate>
+      <sparkle:version>202612080353</sparkle:version>
+      <sparkle:shortVersionString>1.0.49</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Deals opens your board right away: the pipeline you used last. Switch pipelines, or make a new one, from the board's title.
+- All Pipelines (when you have two or more): search every deal, and see each pipeline's stages, value and the deals without a next step.
+- A deal card no longer shows the same name twice.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.49-202612080353/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="PGsUBBN1m+BOIAclrUTDxbnKq4gEi/VoZht2NmyiYc4mxrce6Zpd3H17wE8x6ypIL8Lo8QuCMBkd3J8XmlPLDQ==" length="48733262" />
+    </item>
+    <item>
       <title>1.0.48 (202612072316)</title>
       <pubDate>Mon, 07 Dec 2026 23:24:52 +0000</pubDate>
       <sparkle:version>202612072316</sparkle:version>
