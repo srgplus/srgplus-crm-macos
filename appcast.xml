@@ -6,6 +6,17 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.50 (202612080418)</title>
+      <pubDate>Tue, 08 Dec 2026 04:26:27 +0000</pubDate>
+      <sparkle:version>202612080418</sparkle:version>
+      <sparkle:shortVersionString>1.0.50</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Settings › Members: choose what each Member sees. Everything, or Only Their Deals: the deals of the pipelines you pick and the deals they own, with their contacts, companies, messages, calls and history.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.50-202612080418/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="x7a5j4d0oGDxqjZG/EGdq+7PCFMmj1FQ0DBPczCd/2YH1Mw7YeitplVvJBFNJUdtgX7pqPQrkVzYVinFXnB1AA==" length="48764888" />
+    </item>
+    <item>
       <title>1.0.49 (202612080353)</title>
       <pubDate>Tue, 08 Dec 2026 04:00:27 +0000</pubDate>
       <sparkle:version>202612080353</sparkle:version>
