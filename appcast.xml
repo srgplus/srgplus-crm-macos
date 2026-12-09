@@ -6,6 +6,18 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.58 (202612091121)</title>
+      <pubDate>Wed, 09 Dec 2026 11:28:21 +0000</pubDate>
+      <sparkle:version>202612091121</sparkle:version>
+      <sparkle:shortVersionString>1.0.58</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- A deal has a Money group: what came in (its invoices), what went out (payments in Finance given this deal, and receipts taken on the job) and the profit.
+- Add Receipt on a deal: take a photo or pick a file; the app reads the total, the store and the day, and you check them. The receipt waits for its bank line in Finance.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.58-202612091121/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="Ztn8nTfy4i6Ey134lDvPEDNgXw9GNFNvtJiDgobjdJzIZzp/+hYvSluTW3FWjE8naFgMPKW4TjAd0c2oMv2CAg==" length="50307484" />
+    </item>
+    <item>
       <title>1.0.57 (202612090908)</title>
       <pubDate>Wed, 09 Dec 2026 09:15:21 +0000</pubDate>
       <sparkle:version>202612090908</sparkle:version>
