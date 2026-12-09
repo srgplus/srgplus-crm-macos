@@ -6,6 +6,19 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.62 (202612092145)</title>
+      <pubDate>Wed, 09 Dec 2026 21:56:00 +0000</pubDate>
+      <sparkle:version>202612092145</sparkle:version>
+      <sparkle:shortVersionString>1.0.62</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- An Agent Room interview shows a frame of its video before you press Play, in Activity and in the larger window.
+- An interview shows once in a person's Activity, not twice (once from the person, once from their deal).
+- Store on or off for each workspace, in Settings.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.62-202612092145/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="UL62eIF4syAOy7m9Iuyo+GkOtm7mBG/wWGTiF8EZ+PQn6KdZcbUUlLw6jFkxMKn084pxBTqlN7/By/l9fd+0CA==" length="50640789" />
+    </item>
+    <item>
       <title>1.0.61 (202612092125)</title>
       <pubDate>Wed, 09 Dec 2026 21:32:51 +0000</pubDate>
       <sparkle:version>202612092125</sparkle:version>
