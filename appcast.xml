@@ -6,6 +6,21 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.64 (202612092237)</title>
+      <pubDate>Wed, 09 Dec 2026 22:44:22 +0000</pubDate>
+      <sparkle:version>202612092237</sparkle:version>
+      <sparkle:shortVersionString>1.0.64</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Money on a deal: add a payment you received (a check, cash, a transfer or a card) with its amount, day and payer, and a photo or file of it. It counts in the deal's money in, and Finance matches it to its bank deposit.
+- A deal's Fields group shows the deal's own fields.
+- A form's Video answer plays the interview's recording in its place among the answers.
+- An interview room's card says why it holds no answers: the guest's microphone never connected, or it was on but they didn't answer.
+- Phone Numbers shows its list at once.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.64-202612092237/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="xxA95Hry0zERJbd09+1UwL5LwULVf3p26Qag3wphAbQ09K5xtF9M1wTHOKTZ2f5tJtdz+gbUFCUKWHbCsmYyDw==" length="50817712" />
+    </item>
+    <item>
       <title>1.0.63 (202612092206)</title>
       <pubDate>Wed, 09 Dec 2026 22:14:22 +0000</pubDate>
       <sparkle:version>202612092206</sparkle:version>
