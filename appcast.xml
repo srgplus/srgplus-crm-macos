@@ -6,6 +6,20 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.56 (202612090647)</title>
+      <pubDate>Wed, 09 Dec 2026 06:54:43 +0000</pubDate>
+      <sparkle:version>202612090647</sparkle:version>
+      <sparkle:shortVersionString>1.0.56</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Documents in a deal: the SRG+ Docs documents linked to a deal show in its Attachments, with their status.
+- Scan Document on iPhone and iPad puts a scan into SRG+ Docs, linked to the deal.
+- Settings › Integrations: link your SRG+ Docs workspace.
+- Verify a GoHighLevel number for calls; the keyboard stays up on the upright iPhone Duo.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.56-202612090647/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="jqg1ZbbIrWx/tdKmJGC+EluzMwyFDG+bQRpG3/HK3mGy3FBBMuNtpCsYgHcTsLpSDRWAZkcCw3MzMmaM2g/LAQ==" length="50038147" />
+    </item>
+    <item>
       <title>1.0.55 (202612081913)</title>
       <pubDate>Tue, 08 Dec 2026 19:20:22 +0000</pubDate>
       <sparkle:version>202612081913</sparkle:version>
