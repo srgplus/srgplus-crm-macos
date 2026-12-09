@@ -6,6 +6,18 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.66 (202612092317)</title>
+      <pubDate>Wed, 09 Dec 2026 23:24:55 +0000</pubDate>
+      <sparkle:version>202612092317</sparkle:version>
+      <sparkle:shortVersionString>1.0.66</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Calls: a studio partner who helps run this workspace can turn «Ring my apps» on or off in Calls settings. It is on for Admins, off for Members.
+- A call the caller hangs up while it rings shows as Missed right away.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.66-202612092317/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="vk6+MTPUZme4nWO80qB3f2lf87DZPYBU4MstbHJ6hoUDmi0OYHLVJg5KV/hsdEXjQzNbDkVjHA2I9k4eUSmdBw==" length="50819166" />
+    </item>
+    <item>
       <title>1.0.65 (202612092259)</title>
       <pubDate>Wed, 09 Dec 2026 23:08:03 +0000</pubDate>
       <sparkle:version>202612092259</sparkle:version>
