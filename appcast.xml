@@ -6,6 +6,18 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.60 (202612091830)</title>
+      <pubDate>Wed, 09 Dec 2026 18:38:18 +0000</pubDate>
+      <sparkle:version>202612091830</sparkle:version>
+      <sparkle:shortVersionString>1.0.60</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Owner and Admins can call and text from any number of the workspace.
+- Settings > Phone Numbers opens once, whole, shows whose number it is, and every number opens its settings.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.60-202612091830/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="K1EbSDb92OWIHhfTfXZHAmXW8AZscA6h4RC8boX7kO3K5Qzo8K8f5MQnuDHmhBpIpGilyGdzMvAcd0SUn1QvBg==" length="50606088" />
+    </item>
+    <item>
       <title>1.0.59 (202612091154)</title>
       <pubDate>Wed, 09 Dec 2026 12:01:22 +0000</pubDate>
       <sparkle:version>202612091154</sparkle:version>
