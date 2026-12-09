@@ -6,6 +6,19 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.59 (202612091154)</title>
+      <pubDate>Wed, 09 Dec 2026 12:01:22 +0000</pubDate>
+      <sparkle:version>202612091154</sparkle:version>
+      <sparkle:shortVersionString>1.0.59</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- An Agent Room interview now plays right inside the CRM: its card in a contact's and a deal's history shows the video, the agent's notes and the transcript.
+- The transcript follows the video: the line being said is marked, and a click on a line plays from there. Open in Window shows it large.
+- A form's answers start with the person's interview when they have one.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.59-202612091154/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="tDSJnZ2Q2ErfZ/xwcuJjNQVOWL/ZWFzeGEtY7iGri9D3Vi8M070T90hZN2zsnn8k4lRQN+Hywcdh6rdrTIvXBg==" length="50564910" />
+    </item>
+    <item>
       <title>1.0.58 (202612091121)</title>
       <pubDate>Wed, 09 Dec 2026 11:28:21 +0000</pubDate>
       <sparkle:version>202612091121</sparkle:version>
