@@ -6,6 +6,18 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.86 (202612102217)</title>
+      <pubDate>Thu, 10 Dec 2026 22:27:24 +0000</pubDate>
+      <sparkle:version>202612102217</sparkle:version>
+      <sparkle:shortVersionString>1.0.86</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- A deal's Appointments «+» now offers Attach Existing Meeting: pick one of the person's meetings, or search by title. A meeting on another deal moves to this one. Nothing goes to Google and nobody is emailed.
+- Remove from Deal takes a meeting off the deal (right-click on Mac and iPad, swipe on iPhone).
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.86-202612102217/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="y12hEQNbftlR4bve03rRdEf0r2YF6ajJ6OKpOtdRfw5Ug0sPr4mmP6quKw8csD80wc1DLACxcA/U5TzqwOWbAQ==" length="52381753" />
+    </item>
+    <item>
       <title>1.0.85 (202612102128)</title>
       <pubDate>Thu, 10 Dec 2026 21:38:46 +0000</pubDate>
       <sparkle:version>202612102128</sparkle:version>
