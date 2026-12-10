@@ -6,6 +6,20 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.71 (202612100335)</title>
+      <pubDate>Thu, 10 Dec 2026 03:42:58 +0000</pubDate>
+      <sparkle:version>202612100335</sparkle:version>
+      <sparkle:shortVersionString>1.0.71</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- **Home**: a new first page with what waits today (Review, Unread, Open deals, Today), what to do next, your pinned places and quick actions (New Contact, New Deal, Message, Meeting).
+- **Search everything** from one field: people, companies, deals and messages, with your recent searches.
+- **iPhone**: a new tab bar with Home, Inbox, Calendar and Apps, and Search as its own round button.
+- **Tidier pages**: an empty group on a person's or a deal's page (Deals, Appointments, Attachments, Money and others) starts folded, just its title, the + and the arrow; it opens by itself once something is added.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.71-202612100335/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="PaBxQ/dzkDkHgz353z4mJvzpyzsYeDIElUtes+/C2XInjKTFSy9jx5aFKvjwrSTk4H3nx6odt8qkg2x4rkFuDw==" length="51694329" />
+    </item>
+    <item>
       <title>1.0.70 (202612100322)</title>
       <pubDate>Thu, 10 Dec 2026 03:29:43 +0000</pubDate>
       <sparkle:version>202612100322</sparkle:version>
