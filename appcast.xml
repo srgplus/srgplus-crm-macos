@@ -6,6 +6,17 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.73 (202612100506)</title>
+      <pubDate>Thu, 10 Dec 2026 05:15:08 +0000</pubDate>
+      <sparkle:version>202612100506</sparkle:version>
+      <sparkle:shortVersionString>1.0.73</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- A deal shows its Appointments right after the Deal group, even with none yet; its + books a meeting on the deal and its person.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.73-202612100506/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="L1VIBRXCmmSiIU/WbQ8OF7cY/FzLeeWicQwkMMSDdg3pLeO39+EgLCHEH2aWMCm+t8qJfuNEPQf+HUhcsoOcBg==" length="51760874" />
+    </item>
+    <item>
       <title>1.0.72 (202612100435)</title>
       <pubDate>Thu, 10 Dec 2026 04:46:25 +0000</pubDate>
       <sparkle:version>202612100435</sparkle:version>
