@@ -6,6 +6,17 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.76 (202612100603)</title>
+      <pubDate>Thu, 10 Dec 2026 06:10:30 +0000</pubDate>
+      <sparkle:version>202612100603</sparkle:version>
+      <sparkle:shortVersionString>1.0.76</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Review: Send Later is a round clock button to the right of Approve and Send, in the same style as Edit.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.76-202612100603/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="zYPB+nv3KygR4b5WedZpjoDoN3U+mgok190fx2q7g8nj4ZVL3iz8eAsOkqmTEpx60rT5DEb7X3yb0QtYtBarDw==" length="51939106" />
+    </item>
+    <item>
       <title>1.0.75 (202612100543)</title>
       <pubDate>Thu, 10 Dec 2026 05:51:54 +0000</pubDate>
       <sparkle:version>202612100543</sparkle:version>
