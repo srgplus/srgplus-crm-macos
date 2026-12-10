@@ -6,6 +6,18 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.82 (202612102038)</title>
+      <pubDate>Thu, 10 Dec 2026 20:46:31 +0000</pubDate>
+      <sparkle:version>202612102038</sparkle:version>
+      <sparkle:shortVersionString>1.0.82</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Pipeline and stage settings now show as read only for Members, with the reason: only the Owner and Admins change them.
+- When a change cannot be saved, its message now shows inside the open window or Settings, not behind it.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.82-202612102038/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="GMADFljnOzbXrxNj3/oPRPdQl2/jrgFi+hY/7mS/SfwEJ0L5PZvYE0jG7xxQaWcP2I/+esRgar7bK6SGoJZeCA==" length="52256228" />
+    </item>
+    <item>
       <title>1.0.81 (202612101943)</title>
       <pubDate>Thu, 10 Dec 2026 19:51:34 +0000</pubDate>
       <sparkle:version>202612101943</sparkle:version>
