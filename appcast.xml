@@ -6,6 +6,20 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.72 (202612100435)</title>
+      <pubDate>Thu, 10 Dec 2026 04:46:25 +0000</pubDate>
+      <sparkle:version>202612100435</sparkle:version>
+      <sparkle:shortVersionString>1.0.72</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- One sign-in for Google: Settings › Google Accounts connects Mail, Calendar and Contacts at once. Unticked something at Google? Allow the Rest asks again for only what is missing.
+- Google contacts with an email or a phone come into the CRM. Nothing already in the CRM is overwritten.
+- Several shared calendars: each shared address (hello@, okc@) has its own.
+- iPhone: no stage pills on the Deals board; an error shows as an iOS notification.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.72-202612100435/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="4OT5LzpGaXDb1P+u9vHu2kVCJhUdg0iLqZyz5O04vSysHIP2QWGvF8n/JXbdPY5ekySLQLiGcSXW8j5TqWD2Dw==" length="51753036" />
+    </item>
+    <item>
       <title>1.0.71 (202612100335)</title>
       <pubDate>Thu, 10 Dec 2026 03:42:58 +0000</pubDate>
       <sparkle:version>202612100335</sparkle:version>
