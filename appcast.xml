@@ -6,6 +6,18 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.68 (202612100239)</title>
+      <pubDate>Thu, 10 Dec 2026 02:51:41 +0000</pubDate>
+      <sparkle:version>202612100239</sparkle:version>
+      <sparkle:shortVersionString>1.0.68</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- **Source on every deal and contact**: where the person came from (the ad, the campaign, the form), with Open in Ads Manager and the events the CRM sent to Meta. On a deal it sits at the bottom.
+- Sheets ask before losing what you typed, and a new deal opens right after you make it.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.68-202612100239/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="qugRzvEUk4HpKK8taTkPAsBRf5H9eyk1ZsT+45hLo817FvItYKrfL8+EonnmQdr2364983kkFXseg3LHJTiEAQ==" length="51005739" />
+    </item>
+    <item>
       <title>1.0.67 (202612100117)</title>
       <pubDate>Thu, 10 Dec 2026 01:30:58 +0000</pubDate>
       <sparkle:version>202612100117</sparkle:version>
