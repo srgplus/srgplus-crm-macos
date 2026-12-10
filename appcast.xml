@@ -6,6 +6,18 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.78 (202612100724)</title>
+      <pubDate>Thu, 10 Dec 2026 07:31:36 +0000</pubDate>
+      <sparkle:version>202612100724</sparkle:version>
+      <sparkle:shortVersionString>1.0.78</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Review: Send Later now works for replies to comments and for DMs too, not only texts and emails. A DM can wait only inside the network's reply window; the app says until when.
+- A reply or DM waiting for its time shows when it goes, with Edit (Send Now, Change Time, Don't Send).
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.78-202612100724/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="29+L7Qihmg9YbBDJhAiVC+WzdlsEb8xVb0gcEid4uQQ6rjpPJP7wrIoEG0ztAOxgK8R2Xu/FAV0QVqhU0kREAg==" length="51950403" />
+    </item>
+    <item>
       <title>1.0.77 (202612100647)</title>
       <pubDate>Thu, 10 Dec 2026 06:55:04 +0000</pubDate>
       <sparkle:version>202612100647</sparkle:version>
