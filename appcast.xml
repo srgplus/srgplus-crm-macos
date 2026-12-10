@@ -6,6 +6,19 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.83 (202612102051)</title>
+      <pubDate>Thu, 10 Dec 2026 21:00:37 +0000</pubDate>
+      <sparkle:version>202612102051</sparkle:version>
+      <sparkle:shortVersionString>1.0.83</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Approve and Send shows on the drafts you may send, and a press that does not work says why, right above the buttons.
+- Settings › Mail: Share with Team… shares your own mailbox (hi@, info@) with your team, with nothing to connect again.
+- A shared mailbox's people: «May Send» or «Reads Only», said in words. The person who connected it always may send.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.83-202612102051/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="DA/fbSYKM36vcgGOAkdaypOhuOX7IAjbAtDzNqQ6t7zz+p0nijy3HlPeQfyvf2GFELsyGfFmVzpj1cE4i/VFBQ==" length="52269381" />
+    </item>
+    <item>
       <title>1.0.82 (202612102038)</title>
       <pubDate>Thu, 10 Dec 2026 20:46:31 +0000</pubDate>
       <sparkle:version>202612102038</sparkle:version>
