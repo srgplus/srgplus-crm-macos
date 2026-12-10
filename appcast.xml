@@ -6,6 +6,17 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.81 (202612101943)</title>
+      <pubDate>Thu, 10 Dec 2026 19:51:34 +0000</pubDate>
+      <sparkle:version>202612101943</sparkle:version>
+      <sparkle:shortVersionString>1.0.81</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Verify for Calls shows again for GoHighLevel numbers in Settings > Phone Numbers.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.81-202612101943/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="aY9XjeYQ2oHu5BBG2sVUXiM7pRyp64Ah5U30fUXEN4/zSfg6/M22QkOe9Bhoyi0QAzCGQw51WcyAV6VaSoRcDw==" length="52233250" />
+    </item>
+    <item>
       <title>1.0.80 (202612101840)</title>
       <pubDate>Thu, 10 Dec 2026 18:48:25 +0000</pubDate>
       <sparkle:version>202612101840</sparkle:version>
