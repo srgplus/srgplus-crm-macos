@@ -6,6 +6,17 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.69 (202612100308)</title>
+      <pubDate>Thu, 10 Dec 2026 03:15:36 +0000</pubDate>
+      <sparkle:version>202612100308</sparkle:version>
+      <sparkle:shortVersionString>1.0.69</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- **Keypad**: in Inbox › Calls (or New Call, ⇧⌘K on the Mac) dial any number or pick a contact, then call from your CRM number. A number that is in no contact yet becomes a new lead.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.69-202612100308/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="3HhPj+JH3Gy8jQtYlGHqxqJ0od5e6Q4FSRe2EjCV+GGri7vEypMCLIC1oQL+6fvcXuQIpMvi04YgTEcsxy6FAw==" length="51173792" />
+    </item>
+    <item>
       <title>1.0.68 (202612100239)</title>
       <pubDate>Thu, 10 Dec 2026 02:51:41 +0000</pubDate>
       <sparkle:version>202612100239</sparkle:version>
