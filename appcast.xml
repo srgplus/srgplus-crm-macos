@@ -6,6 +6,19 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.74 (202612100526)</title>
+      <pubDate>Thu, 10 Dec 2026 05:35:34 +0000</pubDate>
+      <sparkle:version>202612100526</sparkle:version>
+      <sparkle:shortVersionString>1.0.74</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Settings › Integrations › GoHighLevel: pick your GoHighLevel account and choose texts, calls, contacts and appointments.
+- Deal page: Appointments right after the Deal group; the Keypad keys stay round and type on touch.
+- iPhone: no stage pills on the Deals board; an error shows as an iOS notification.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.74-202612100526/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="ihgo1WuleWvZwi29VlyNC562FWmOHVD4w4bjZSCWgMfBdGmqgZa+zVGf/tkEvjo0YdCADGO5Nj9AynaXYnm0Bw==" length="51909318" />
+    </item>
+    <item>
       <title>1.0.73 (202612100506)</title>
       <pubDate>Thu, 10 Dec 2026 05:15:08 +0000</pubDate>
       <sparkle:version>202612100506</sparkle:version>
