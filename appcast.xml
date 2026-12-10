@@ -6,6 +6,18 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.67 (202612100117)</title>
+      <pubDate>Thu, 10 Dec 2026 01:30:58 +0000</pubDate>
+      <sparkle:version>202612100117</sparkle:version>
+      <sparkle:shortVersionString>1.0.67</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- New meeting status Needs outcome: a meeting still Unconfirmed or Confirmed a while after it ends gets it by itself, and a stage can take it.
+- Settings › Calendar › Mark as Needs outcome: right away, after 5 minutes to 7 days (2 hours unless changed), a custom time, or never.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.67-202612100117/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="q2MMrGDgxOl/M0LUnKTyjCCRyWi7rwV7dcYyNtbqy0WB8xeSIlksPrHgJjYrTHN8lFWpNOoSz8pgi02QDHJ6Ag==" length="50876930" />
+    </item>
+    <item>
       <title>1.0.66 (202612092317)</title>
       <pubDate>Wed, 09 Dec 2026 23:24:55 +0000</pubDate>
       <sparkle:version>202612092317</sparkle:version>
