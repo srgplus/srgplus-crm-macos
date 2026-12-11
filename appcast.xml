@@ -6,6 +6,19 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.88 (202612110113)</title>
+      <pubDate>Fri, 11 Dec 2026 01:20:48 +0000</pubDate>
+      <sparkle:version>202612110113</sparkle:version>
+      <sparkle:shortVersionString>1.0.88</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Inbox: the states (All, Needs Reply, Waiting, Later, Done) are a row of capsules that scrolls sideways, All first.
+- Whose conversations, social accounts and Unread Only are now one people button right of the search.
+- Email: the categories (All Mail first, then Primary, Transactions, Updates, Promotions) sit under the states.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.88-202612110113/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="AV0KGCAVa9yyKIrdUxb74LSXKbKx42YQPzJ1DYiXDEjM7M62pudXwERen0Y6jAELhzXBiivanJwf3jFgZvHOAg==" length="52415731" />
+    </item>
+    <item>
       <title>1.0.87 (202612110052)</title>
       <pubDate>Fri, 11 Dec 2026 01:03:21 +0000</pubDate>
       <sparkle:version>202612110052</sparkle:version>
