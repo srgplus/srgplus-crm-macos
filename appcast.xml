@@ -6,6 +6,17 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.89 (202612110151)</title>
+      <pubDate>Fri, 11 Dec 2026 01:59:26 +0000</pubDate>
+      <sparkle:version>202612110151</sparkle:version>
+      <sparkle:shortVersionString>1.0.89</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Inbox: the picked state (All, Needs Reply, Waiting, Later, Done) is graphite, so each row has its own colour: channels blue, states graphite, email categories their own.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.89-202612110151/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="yFshFaFnke7iZNr00tkl68YSnxlVT6ej01uavXROpdIry3LXMeNA10Wp3znBzgU24eJCjZ6ve8vmNdjY7581BQ==" length="52417916" />
+    </item>
+    <item>
       <title>1.0.88 (202612110113)</title>
       <pubDate>Fri, 11 Dec 2026 01:20:48 +0000</pubDate>
       <sparkle:version>202612110113</sparkle:version>
