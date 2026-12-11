@@ -6,6 +6,22 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.1.3 (202612110815)</title>
+      <pubDate>Fri, 11 Dec 2026 08:23:41 +0000</pubDate>
+      <sparkle:version>202612110815</sparkle:version>
+      <sparkle:shortVersionString>1.1.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Reply box: the same box as SRG+ Chat on every channel. The "+" adds photos and files to an email, Send Later to a text, templates to Instagram.
+- Email: the Subject and the attached files sit in the box; Expand opens the whole email, as Reply in Mail.
+- Send Later: the box turns green and dashed; a scheduled text shows as a dashed bubble with its time and Edit.
+- Files in an email look as in Mail: the file icon, its name and size.
+- Inbox: the name and actions on top, the tabs stay while you scroll, messages scroll under the reply box.
+- "Are you enjoying SRG+ CRM?" after good moments, and Rate in Settings.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.1.3-202612110815/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="P/2HHWlkG2dF+pWFYUBKfK2VFHW6cRJiOya1AAKXJ7h13PBYKp9Mstm7mininWdAiQoKdtyAG3yRPs9Anfa/AQ==" length="52698090" />
+    </item>
+    <item>
       <title>1.1.2 (202612110539)</title>
       <pubDate>Fri, 11 Dec 2026 05:51:56 +0000</pubDate>
       <sparkle:version>202612110539</sparkle:version>
