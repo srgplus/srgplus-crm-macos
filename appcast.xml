@@ -6,6 +6,17 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.1.1 (202612110508)</title>
+      <pubDate>Fri, 11 Dec 2026 05:15:58 +0000</pubDate>
+      <sparkle:version>202612110508</sparkle:version>
+      <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Review: pick many tasks at once (Shift or Command click, or Select All) and close them all with Done or Dismiss. Works in "View as" too.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.1.1-202612110508/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="rYyqUNfr31zaMTopMOCQN8Gj+9r9Si3Bk6amPuS/gBmDKoeXTN37L4t/EgQchvXHgkUKf2kz3YorIOYMunfHDQ==" length="52473740" />
+    </item>
+    <item>
       <title>1.0.91 (202612110314)</title>
       <pubDate>Fri, 11 Dec 2026 03:23:07 +0000</pubDate>
       <sparkle:version>202612110314</sparkle:version>
