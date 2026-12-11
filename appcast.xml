@@ -6,6 +6,17 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.87 (202612110052)</title>
+      <pubDate>Fri, 11 Dec 2026 01:03:21 +0000</pubDate>
+      <sparkle:version>202612110052</sparkle:version>
+      <sparkle:shortVersionString>1.0.87</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- **Ask Agent:** when an agent finishes the job you gave it, its result now shows in the task right away. Before, the box kept saying «is writing…» until you reopened the app.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.87-202612110052/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="WnihKu5cr+sLDXylki6/gxwDgRv+oyWEs0GEIz0rh7SRdmdG6eWtMaHv1S0R10JwnfYmUyKbRvIKZoyHALjiDQ==" length="52387731" />
+    </item>
+    <item>
       <title>1.0.86 (202612102217)</title>
       <pubDate>Thu, 10 Dec 2026 22:27:24 +0000</pubDate>
       <sparkle:version>202612102217</sparkle:version>
