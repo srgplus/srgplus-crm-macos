@@ -6,6 +6,17 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0.91 (202612110314)</title>
+      <pubDate>Fri, 11 Dec 2026 03:23:07 +0000</pubDate>
+      <sparkle:version>202612110314</sparkle:version>
+      <sparkle:shortVersionString>1.0.91</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- iPhone Duo held upright: the list and the open item each take half the screen, like Chat.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.0.91-202612110314/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="2SVg3efyEm22MxVDYur0Nz1VpNHoaLQq4esnW0X0qfW4iGxZ6zF45WJtw7Zj+fbuRDDLKfAXcM0ilVgCLG2LBw==" length="52425690" />
+    </item>
+    <item>
       <title>1.0.90 (202612110213)</title>
       <pubDate>Fri, 11 Dec 2026 02:23:49 +0000</pubDate>
       <sparkle:version>202612110213</sparkle:version>
