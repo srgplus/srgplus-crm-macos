@@ -6,6 +6,19 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.2.9 (202612121136)</title>
+      <pubDate>Sat, 12 Dec 2026 11:43:53 +0000</pubDate>
+      <sparkle:version>202612121136</sparkle:version>
+      <sparkle:shortVersionString>1.2.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Commissions: one place for what the team and the partners earn. Owners and approvers see Team, Partners and Payouts, approve lines and pay with Pay… (one bill per person in Finance › Bills); everyone else sees My Commissions with what is owed, waiting and on open jobs.
+- A deal now shows its Commission under Money: the profit, the overhead, each person's share and what the company keeps.
+- Settings › Commissions: team plans and partner programs in one list, with an example of what a plan pays on a $20,000 job, who approves, and the company each person is paid through.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.2.9-202612121136/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="J1ppVuvpI6k8r9deMp8MPeDRloBKletgHmMi/6/kU5fjfU90wCarKVmsENwBYUKZQP5/q2gKlo6IbnGEkk//Dg==" length="53887971" />
+    </item>
+    <item>
       <title>1.2.8 (202612120945)</title>
       <pubDate>Sat, 12 Dec 2026 09:52:11 +0000</pubDate>
       <sparkle:version>202612120945</sparkle:version>
