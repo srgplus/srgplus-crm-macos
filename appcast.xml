@@ -6,6 +6,18 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.2.5 (202612120836)</title>
+      <pubDate>Sat, 12 Dec 2026 08:43:58 +0000</pubDate>
+      <sparkle:version>202612120836</sparkle:version>
+      <sparkle:shortVersionString>1.2.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Texts on the iMessage line now take photos and videos up to 100 MB (emails stay at 18 MB).
+- A video bigger than that is made smaller before it goes, with a progress line; one that is still too long asks you to trim it.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.2.5-202612120836/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="5IcccV5k5lD71svxXqoecaAyNflsCpuRRK3833vUmvce8HLKF42bx/zyfc5QC6GYEHG3/IvR7GbTT5QdXPKyCw==" length="53054129" />
+    </item>
+    <item>
       <title>1.2.4 (202612120457)</title>
       <pubDate>Sat, 12 Dec 2026 05:04:47 +0000</pubDate>
       <sparkle:version>202612120457</sparkle:version>
