@@ -6,6 +6,17 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.2.8 (202612120945)</title>
+      <pubDate>Sat, 12 Dec 2026 09:52:11 +0000</pubDate>
+      <sparkle:version>202612120945</sparkle:version>
+      <sparkle:shortVersionString>1.2.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- When you pick a big video for a text and open another contact while it is being made smaller, it stops, and the video never lands in the other person's text.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.2.8-202612120945/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="dc2BEs635fztvuRL8/IFNlfvH6d/TVzRjv577GASh3FZQqQFqq6NByHS2+Px/c+vWmUU25FFQpnfVZV6uqtVBA==" length="53076141" />
+    </item>
+    <item>
       <title>1.2.7 (202612120929)</title>
       <pubDate>Sat, 12 Dec 2026 09:36:16 +0000</pubDate>
       <sparkle:version>202612120929</sparkle:version>
