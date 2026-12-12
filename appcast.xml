@@ -6,6 +6,18 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.2.3 (202612120329)</title>
+      <pubDate>Sat, 12 Dec 2026 03:36:17 +0000</pubDate>
+      <sparkle:version>202612120329</sparkle:version>
+      <sparkle:shortVersionString>1.2.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- The Owner, Followers and member pickers on iPhone and iPad are bigger: wider, larger rows and pictures, the whole list without scrolling where it fits, and they open on the side with room.
+- AI agents show their own SRG+ picture in these lists instead of initials.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.2.3-202612120329/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="LgSRJKkTLb30aHlSJV77fQl7jJCHsFjHfVR2gI+98nVJVKPrVqkvdRGNv7DOuxlVHnUuOFL8bcie51rqlIq+Bg==" length="52978895" />
+    </item>
+    <item>
       <title>1.2.2 (202612120302)</title>
       <pubDate>Sat, 12 Dec 2026 03:10:46 +0000</pubDate>
       <sparkle:version>202612120302</sparkle:version>
