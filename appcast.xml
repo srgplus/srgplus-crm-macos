@@ -6,6 +6,19 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.2.6 (202612120914)</title>
+      <pubDate>Sat, 12 Dec 2026 09:22:17 +0000</pubDate>
+      <sparkle:version>202612120914</sparkle:version>
+      <sparkle:shortVersionString>1.2.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Deals opens on All Pipelines when the workspace has more than one pipeline (one pipeline opens its board).
+- New Location… at the end of a deal's Location menu and in New Deal's Location picker (Owner and Admins).
+- The board's location filter is hidden when no location is turned on.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.2.6-202612120914/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="PTNTVvuMmhyPtDTA/klzYtEcKQ5XniSjdlggV5JqeIkhFxyLRJs349UJSPacxk8T0CkXGgAdrvD1k1dGxIJjBA==" length="53051236" />
+    </item>
+    <item>
       <title>1.2.5 (202612120836)</title>
       <pubDate>Sat, 12 Dec 2026 08:43:58 +0000</pubDate>
       <sparkle:version>202612120836</sparkle:version>
