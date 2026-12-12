@@ -6,6 +6,19 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.2.2 (202612120302)</title>
+      <pubDate>Sat, 12 Dec 2026 03:10:46 +0000</pubDate>
+      <sparkle:version>202612120302</sparkle:version>
+      <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- iMessage: texts sent through your iMessage line show in blue, SMS in green, with an «iMessage» or «Text Message» caption.
+- Photos and videos in texts show as tiles, and you can send them from the reply box. «Send as SMS» forces a plain text.
+- Settings › Phone Numbers has an «iMessage line» group: connect the studio's Mac and see whether it is online.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.2.2-202612120302/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="R50jAa9krNEDu0rmlL2NIZTUufg6CcBkZIoh2sGoVD4KRlv91EOMbtyfet/ouXmgtyEQfsWI2d1AE2lvb4EiAA==" length="52970655" />
+    </item>
+    <item>
       <title>1.2.1 (202612120244)</title>
       <pubDate>Sat, 12 Dec 2026 02:51:22 +0000</pubDate>
       <sparkle:version>202612120244</sparkle:version>
