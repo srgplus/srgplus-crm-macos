@@ -6,6 +6,22 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.2.1 (202612120244)</title>
+      <pubDate>Sat, 12 Dec 2026 02:51:22 +0000</pubDate>
+      <sparkle:version>202612120244</sparkle:version>
+      <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Locations: each deal can belong to one of your offices or branches. The location shows on the card and in the deal's header, where you change it.
+- Deals: a Location filter next to the owner filter shows one location at a time, or deals with no location.
+- New Deal and Edit Deal have a Location.
+- Settings › Locations: add, rename and turn off locations. Owners and Admins can limit a member to chosen locations.
+- Files in an email sit on their own row, as cards like in Mail.
+- Jobs: Money lists the paid costs, also on jobs with no invoices.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.2.1-202612120244/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="7FkSQ6rU3vqbEJwDOO2LXdNprVN2yyizQet85A4SkZ9jCWAVGxdEBOzDnlprLwmrSBda7OdRPBGoSaLk6PwBAw==" length="52854888" />
+    </item>
+    <item>
       <title>1.1.4 (202612120200)</title>
       <pubDate>Sat, 12 Dec 2026 02:07:17 +0000</pubDate>
       <sparkle:version>202612120200</sparkle:version>
