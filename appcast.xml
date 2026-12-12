@@ -6,6 +6,18 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.2.4 (202612120457)</title>
+      <pubDate>Sat, 12 Dec 2026 05:04:47 +0000</pubDate>
+      <sparkle:version>202612120457</sparkle:version>
+      <sparkle:shortVersionString>1.2.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- A contact can now have more than one type: keep the main type and add others under **Also** in the type menu (for example a customer who is also a vendor).
+- Extra types show as small chips in the contact list, the table and on the board, and filters, smart lists and campaigns find people by any of their types.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.2.4-202612120457/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="7NCyswDL0a56CtFWzJgRzm1ZobqS357Aanrl0klq5F3cfF6yONmBtZvaO48msx+QDcxcygiJOOu8clfQd7GHCQ==" length="53016982" />
+    </item>
+    <item>
       <title>1.2.3 (202612120329)</title>
       <pubDate>Sat, 12 Dec 2026 03:36:17 +0000</pubDate>
       <sparkle:version>202612120329</sparkle:version>
