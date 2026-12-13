@@ -6,6 +6,18 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.3.2 (202612130901)</title>
+      <pubDate>Sun, 13 Dec 2026 09:10:12 +0000</pubDate>
+      <sparkle:version>202612130901</sparkle:version>
+      <sparkle:shortVersionString>1.3.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- **Email by mailbox:** under Inbox › Email, each of your addresses with its own Inbox, Sent and Spam, like Mail. All Inboxes, All Sent and All Spam sit on top.
+- **Faster with big workspaces:** the side menu and Contacts no longer count every person again on every redraw.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.3.2-202612130901/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="yd8/zSEUB/C1w6NUiYb37bOE2PjvuoxGn65G5Ngx1dpL+7em6L0xQhoIK317kY5ljnBBWsVDBJrFk4M+PUqmCw==" length="53953346" />
+    </item>
+    <item>
       <title>1.3.1 (202612130609)</title>
       <pubDate>Sun, 13 Dec 2026 06:17:20 +0000</pubDate>
       <sparkle:version>202612130609</sparkle:version>
