@@ -6,6 +6,18 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.3.3 (202612131117)</title>
+      <pubDate>Sun, 13 Dec 2026 11:25:00 +0000</pubDate>
+      <sparkle:version>202612131117</sparkle:version>
+      <sparkle:shortVersionString>1.3.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Email folders and mailboxes open much faster, with a loading sign while the first page comes in.
+- A click on Email or on a mailbox opens it, like Mail. The arrow next to it shows or hides its folders.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.3.3-202612131117/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="hgIc6WiiiMEAPUdd27ctErYQLk8JjYyCj3rjKAHAhSRHtaVQjXZcKu3QwgeZrmAZ9jSMPvYyQNZDkSGcqFDpBA==" length="53973595" />
+    </item>
+    <item>
       <title>1.3.2 (202612130901)</title>
       <pubDate>Sun, 13 Dec 2026 09:10:12 +0000</pubDate>
       <sparkle:version>202612130901</sparkle:version>
