@@ -6,6 +6,17 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.3.1 (202612130609)</title>
+      <pubDate>Sun, 13 Dec 2026 06:17:20 +0000</pubDate>
+      <sparkle:version>202612130609</sparkle:version>
+      <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- The Inbox shows the channels (All, Email, DMs, Comments, Texts, Calls, Spam) at the top of the list on every view, the picked one lit.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.3.1-202612130609/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="5RoxNyjySSvkL9V0q04CGMi1WHiGXviDN38n5LH49456sQW5Ug2YQyVNZ2re3ApCYCzZQot16i8I7hEL2gOICA==" length="53896449" />
+    </item>
+    <item>
       <title>1.2.9 (202612121136)</title>
       <pubDate>Sat, 12 Dec 2026 11:43:53 +0000</pubDate>
       <sparkle:version>202612121136</sparkle:version>
