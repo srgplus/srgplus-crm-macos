@@ -6,6 +6,17 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.4.1 (202612142326)</title>
+      <pubDate>Mon, 14 Dec 2026 23:37:08 +0000</pubDate>
+      <sparkle:version>202612142326</sparkle:version>
+      <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- In Review, Select All now picks the agents' drafts too. Send sends every draft you picked after one question, and Dismiss drops them.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.4.1-202612142326/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="ADLphogvjKkuc6NEBmOfSCpblYZbIBQMv/OB/XtpYfZ+TDx7is8Joq94oNma9BzRqBaaCwZrjqMFJqQaV/DtAw==" length="54030415" />
+    </item>
+    <item>
       <title>1.3.4 (202612142142)</title>
       <pubDate>Mon, 14 Dec 2026 21:50:26 +0000</pubDate>
       <sparkle:version>202612142142</sparkle:version>
