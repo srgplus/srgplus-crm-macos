@@ -6,6 +6,18 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.3.4 (202612142142)</title>
+      <pubDate>Mon, 14 Dec 2026 21:50:26 +0000</pubDate>
+      <sparkle:version>202612142142</sparkle:version>
+      <sparkle:shortVersionString>1.3.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- A phone number can now be used by more than one person: in Settings › Phone Numbers, «Also used by» picks the people who get its calls and texts too.
+- Money always shows in dollars, like «$0», whatever your Mac's region.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.3.4-202612142142/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="gJBwuurOZmbMLsEaxUjTWz6sFDxKr93PzxiCVutWPDI8+yH1TJ3HWKfRU3AUemH6cRh8ojma6uRUJ9Od9eb/Cw==" length="54046119" />
+    </item>
+    <item>
       <title>1.3.3 (202612131117)</title>
       <pubDate>Sun, 13 Dec 2026 11:25:00 +0000</pubDate>
       <sparkle:version>202612131117</sparkle:version>
