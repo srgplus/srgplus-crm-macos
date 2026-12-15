@@ -6,6 +6,18 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.4.2 (202612150052)</title>
+      <pubDate>Tue, 15 Dec 2026 01:07:27 +0000</pubDate>
+      <sparkle:version>202612150052</sparkle:version>
+      <sparkle:shortVersionString>1.4.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- **Deal views:** save a part of a pipeline (its stages, an owner, a location) as a view, under Deals in the sidebar and in the pipeline's title menu. Settings › People › Deals Opens On picks the view Deals opens on for each person, and a Member who sees only deals can be given views instead of whole pipelines.
+- **Review:** the number beside Review counts what the screen shows, and Select All picks agents' drafts too.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.4.2-202612150052/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="wAcm0ArMHNYphwqo4b77N5IOeMYWdg4650uvbytpCSD27KRQqGHJJ68GK6ErMgzKwk/yTENMdmsdXBQX52kBAg==" length="54312225" />
+    </item>
+    <item>
       <title>1.4.1 (202612142326)</title>
       <pubDate>Mon, 14 Dec 2026 23:37:08 +0000</pubDate>
       <sparkle:version>202612142326</sparkle:version>
