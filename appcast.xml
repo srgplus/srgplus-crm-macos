@@ -6,6 +6,18 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.4.4 (202612150622)</title>
+      <pubDate>Tue, 15 Dec 2026 06:33:00 +0000</pubDate>
+      <sparkle:version>202612150622</sparkle:version>
+      <sparkle:shortVersionString>1.4.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Inbox: Texts, Calls, DMs and Comments now open into All Incoming, All Sent and one row per number or account.
+- Texts: a workspace can have several iMessage lines, each with its own people. Settings > Phone Numbers shows every line, and the From menu lists the lines you may use.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.4.4-202612150622/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="Iu+uuRTlSoLbdgV2XTS0hhL3ntK3zUaeuSPf0JK8A/abHqmd6HHLW1O0PHapZWap4/zBc7q1F0j0jgkEHF9mAQ==" length="54437817" />
+    </item>
+    <item>
       <title>1.4.3 (202612150123)</title>
       <pubDate>Tue, 15 Dec 2026 01:32:22 +0000</pubDate>
       <sparkle:version>202612150123</sparkle:version>
