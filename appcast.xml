@@ -6,6 +6,18 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.5.6 (202612192219)</title>
+      <pubDate>Sat, 19 Dec 2026 22:27:14 +0000</pubDate>
+      <sparkle:version>202612192219</sparkle:version>
+      <sparkle:shortVersionString>1.5.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Connecting a Google account now asks only for Mail and Calendar, so Google's screen shows no warning.
+- Google contacts have their own switch on the account in Settings › Google: turn on «Add Google contacts to the CRM».
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.5.6-202612192219/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="6ULLs6sGWC4NaupyiM7XExzKUUPoZ7BQ3bvwNFZBGEVpfKeiFEQOJTFLNEgCXDHzIgL9/+ho2owge1+VR5zGAg==" length="55799874" />
+    </item>
+    <item>
       <title>1.5.5 (202612190924)</title>
       <pubDate>Sat, 19 Dec 2026 09:36:02 +0000</pubDate>
       <sparkle:version>202612190924</sparkle:version>
