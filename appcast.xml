@@ -6,6 +6,19 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.5.4 (202612190903)</title>
+      <pubDate>Sat, 19 Dec 2026 09:11:40 +0000</pubDate>
+      <sparkle:version>202612190903</sparkle:version>
+      <sparkle:shortVersionString>1.5.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Affiliates, Commissions and Payouts now sit together in a new **Sales** section of the sidebar.
+- The sidebar remembers which groups you left open.
+- Refund a store order right from its page.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.5.4-202612190903/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="ydjZB90phjpgOQ6Xnf83X1W4jGZF6r7Kf5zG+E6/F08L4JnLUJbyCnnPcHtFR1IvPm3K/ZvpuS8WgFgFpONACg==" length="55776542" />
+    </item>
+    <item>
       <title>1.5.2 (202612190316)</title>
       <pubDate>Sat, 19 Dec 2026 03:25:57 +0000</pubDate>
       <sparkle:version>202612190316</sparkle:version>
