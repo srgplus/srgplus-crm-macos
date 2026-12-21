@@ -6,6 +6,19 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.6.1 (202612212114)</title>
+      <pubDate>Mon, 21 Dec 2026 21:25:50 +0000</pubDate>
+      <sparkle:version>202612212114</sparkle:version>
+      <sparkle:shortVersionString>1.6.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- A stage can ask for a reason. Turn on «Ask for a reason» in Settings › Pipelines › a won or lost stage, and give it its own list: a deal then moves there only with one of those reasons.
+- A reason like Other can ask for a few words too («Asks for a note»).
+- The deal shows the reason and the note, and its history says them.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.6.1-202612212114/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="TZDc2nWVCNacV704DZvRyKpNyM+YOqmiGKwcXWsHnFXh21+KYe5vV08FkulTawQ5ewI5uKsJlz7bdPjVz+p5BA==" length="55935198" />
+    </item>
+    <item>
       <title>1.5.6 (202612192219)</title>
       <pubDate>Sat, 19 Dec 2026 22:27:14 +0000</pubDate>
       <sparkle:version>202612192219</sparkle:version>
