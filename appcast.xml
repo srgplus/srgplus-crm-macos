@@ -6,6 +6,17 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.6.2 (202612212145)</title>
+      <pubDate>Mon, 21 Dec 2026 21:54:10 +0000</pubDate>
+      <sparkle:version>202612212145</sparkle:version>
+      <sparkle:shortVersionString>1.6.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- **Auto Top-Up: pick when it tops up.** Settings › Plan and Billing now has «When Below» next to «Amount», so you can set, for example, «when below $50, add $50».
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.6.2-202612212145/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="PLnOJVXeLW/NPbPmA4jv5S6/SQJ9gRB3EAz7nvr1L5S2O7XupXna/cm/rPA7rFPnAGnyzHYykHgK6I7ZPem3BQ==" length="55945696" />
+    </item>
+    <item>
       <title>1.6.1 (202612212114)</title>
       <pubDate>Mon, 21 Dec 2026 21:25:50 +0000</pubDate>
       <sparkle:version>202612212114</sparkle:version>
