@@ -6,6 +6,19 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.7.2 (202612222039)</title>
+      <pubDate>Tue, 22 Dec 2026 20:47:58 +0000</pubDate>
+      <sparkle:version>202612222039</sparkle:version>
+      <sparkle:shortVersionString>1.7.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Inbox: conversations no longer lie over each other; every row has room for two lines of the message.
+- Inbox: a phone number or a name added to a contact shows on their card by itself, without a refresh.
+- Ask Agent says how long it takes while the agent works.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.7.2-202612222039/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="NaLxmoxfS7sv7Rz3THbSSu2Na48WVxYCKtt8T9l31G8OobWXiwZDAPzkMA93lZLN/CHBrezeb4r9NAwr7753CA==" length="56242022" />
+    </item>
+    <item>
       <title>1.7.1 (202612221922)</title>
       <pubDate>Tue, 22 Dec 2026 20:15:48 +0000</pubDate>
       <sparkle:version>202612221922</sparkle:version>
