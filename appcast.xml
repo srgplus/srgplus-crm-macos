@@ -6,6 +6,18 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.7.4 (202612230743)</title>
+      <pubDate>Wed, 23 Dec 2026 07:51:20 +0000</pubDate>
+      <sparkle:version>202612230743</sparkle:version>
+      <sparkle:shortVersionString>1.7.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- **Insert in Reply.** When you ask an agent to write a follow-up in a task, one button now puts its message into the reply box, with the subject. You read it, change what you want and send it yourself. Once it is sent, the agent's job closes by itself.
+- If the box already has your own words, the app asks before it replaces them.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.7.4-202612230743/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="MYUsiCmW2iLjtP4ccXz+ZUb3wpzShmL+m+GNdFjMD6Lthz0LfZvEHoV99FYidwZ+LDIID7VF9ORIlQOkioZLDA==" length="56379617" />
+    </item>
+    <item>
       <title>1.7.3 (202612230245)</title>
       <pubDate>Wed, 23 Dec 2026 03:01:56 +0000</pubDate>
       <sparkle:version>202612230245</sparkle:version>
