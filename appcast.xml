@@ -6,6 +6,18 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.7.5 (202612232311)</title>
+      <pubDate>Wed, 23 Dec 2026 23:43:17 +0000</pubDate>
+      <sparkle:version>202612232311</sparkle:version>
+      <sparkle:shortVersionString>1.7.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- **Pictures in the workspace menu.** On macOS 27 the menu lost its workspace pictures. They are back, and a workspace without a picture shows its first letter.
+- A workspace that belongs to another one now sits a little to the right, under its main workspace.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.7.5-202612232311/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="JrohnvroBN8qpvIM7MrXcNlFSagF2GgSBC3d0r/sybQMdNOXw813al+EH6uxfBjgVpEQYMMmWLV5LZnUIpUWDQ==" length="56374720" />
+    </item>
+    <item>
       <title>1.7.4 (202612230743)</title>
       <pubDate>Wed, 23 Dec 2026 07:51:20 +0000</pubDate>
       <sparkle:version>202612230743</sparkle:version>
