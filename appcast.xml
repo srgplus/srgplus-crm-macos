@@ -6,6 +6,19 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.7.7 (202612240809)</title>
+      <pubDate>Thu, 24 Dec 2026 08:22:25 +0000</pubDate>
+      <sparkle:version>202612240809</sparkle:version>
+      <sparkle:shortVersionString>1.7.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- New: Social Calendar under Marketing. See your brands' posts by Day, Week and Month.
+- Schedule new posts for your connected social accounts right in the CRM.
+- Your brands appear once an SRG+ profile is linked to the workspace (Settings, Integrations).
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.7.7-202612240809/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="69iEZAymKzrZPVVhyBqYsVoooZwZeF4Vg2sX7bV62HOCWd6uwd0fsZ50UrS7z36rNa3wWboriuSlOMhooyOIBg==" length="62842242" />
+    </item>
+    <item>
       <title>1.7.6 (202612240037)</title>
       <pubDate>Thu, 24 Dec 2026 00:47:30 +0000</pubDate>
       <sparkle:version>202612240037</sparkle:version>
