@@ -6,6 +6,20 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.7.6 (202612240037)</title>
+      <pubDate>Thu, 24 Dec 2026 00:47:30 +0000</pubDate>
+      <sparkle:version>202612240037</sparkle:version>
+      <sparkle:shortVersionString>1.7.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Your Inbox is there the moment the app opens, and DMs, Email, Texts, Calls and Comments open at once instead of on an empty list.
+- An email quoted inside another one looks as it does in Mail: a colored bar beside the text, no ">" signs.
+- A reply to a plain-text email no longer puts ">" signs in what your client reads.
+- Contact types show their color dots in the menu on macOS 27.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.7.6-202612240037/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="NF9lK4gCsexMR2MvpRheQjEh3QhL1bl/tFel1oIoJcZgxZ7BfaTkxld1ekkhhJAO1plyVquBkJ7Xh3uYpyqJCA==" length="56439919" />
+    </item>
+    <item>
       <title>1.7.5 (202612232311)</title>
       <pubDate>Wed, 23 Dec 2026 23:43:17 +0000</pubDate>
       <sparkle:version>202612232311</sparkle:version>
