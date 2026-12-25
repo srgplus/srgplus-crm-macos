@@ -6,6 +6,18 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.7.10 (202612252144)</title>
+      <pubDate>Fri, 25 Dec 2026 22:00:26 +0000</pubDate>
+      <sparkle:version>202612252144</sparkle:version>
+      <sparkle:shortVersionString>1.7.10</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Schedule a post from SRG+: on a content's page in SRG+, open the "…" menu and choose Schedule a Post. SRG+ CRM opens New Post with the brand and the content already filled in. The menu item comes with the next SRG+ update.
+- If the brand belongs to another of your workspaces, the CRM opens that workspace first.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.7.10-202612252144/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="iSaIFECkzE54WtWzmRO6YPhWfA4U6B9dZgkykNt/7f6PLEFt1xYtK23WIJ4/w2eQgbh4JhpaY6M3istNtYEgAw==" length="62944527" />
+    </item>
+    <item>
       <title>1.7.9 (202612250636)</title>
       <pubDate>Fri, 25 Dec 2026 06:49:23 +0000</pubDate>
       <sparkle:version>202612250636</sparkle:version>
