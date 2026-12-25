@@ -6,6 +6,19 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.7.9 (202612250636)</title>
+      <pubDate>Fri, 25 Dec 2026 06:49:23 +0000</pubDate>
+      <sparkle:version>202612250636</sparkle:version>
+      <sparkle:shortVersionString>1.7.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Social Calendar: every brand you picked now stays in the row at the top, also after you turn on All Workspaces.
+- A post made of many Reels now opens with its own text and cover instead of "Post", and each result shows the date and time it went out.
+- AI features now use our own AI icon.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.7.9-202612250636/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="WnqH4s6DPfRUsfw80/VDTfZzqTHgwqzpPSp97Qll3omlchBEALAl1OJ51WZIdkQiOu42yewVOk2gi7fqcncWBA==" length="62876027" />
+    </item>
+    <item>
       <title>1.7.8 (202612241012)</title>
       <pubDate>Thu, 24 Dec 2026 10:23:59 +0000</pubDate>
       <sparkle:version>202612241012</sparkle:version>
