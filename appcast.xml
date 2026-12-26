@@ -6,6 +6,19 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.7.11 (202612260151)</title>
+      <pubDate>Sat, 26 Dec 2026 02:08:27 +0000</pubDate>
+      <sparkle:version>202612260151</sparkle:version>
+      <sparkle:shortVersionString>1.7.11</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Choose which workspaces notify you: Settings › Notifications › Workspaces has a switch for each one. A workspace that is off sends you no notifications, calls or calendar reminders, and is not in the red number.
+- In the workspace menu the ones that are off are at the bottom, under Muted, with a gray count. They open as before.
+- The Owner and Admins can set the same switches for a teammate, in the workspaces they run.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.7.11-202612260151/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="+CYWL6KwBZgPHVJSpQNKNWV0FRkwrJplsIBvp9Cr71r3V7Lh+YxMBtmE55kyTMx2dhthWxLBcmCSuDPwk2WZDw==" length="63009913" />
+    </item>
+    <item>
       <title>1.7.10 (202612252144)</title>
       <pubDate>Fri, 25 Dec 2026 22:00:26 +0000</pubDate>
       <sparkle:version>202612252144</sparkle:version>
