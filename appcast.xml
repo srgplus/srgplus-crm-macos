@@ -6,6 +6,18 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.7.12 (202612290611)</title>
+      <pubDate>Tue, 29 Dec 2026 06:22:51 +0000</pubDate>
+      <sparkle:version>202612290611</sparkle:version>
+      <sparkle:shortVersionString>1.7.12</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Reports has Social: views, reactions, impressions and posts of your brands by network, for a day, a week, a month or longer, with the change against the period before and your top posts.
+- Beside an open report the cards on the left are smaller, so their numbers always fit.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.7.12-202612290611/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="xx4t+frD6d9hLXd6u3lF9JXYeo5DUqEhwS5HpLGU8rE3L7ltsY+Eu0IwMx0t3oaP8TGVP5h/M38mdfg3pjWUDw==" length="63521214" />
+    </item>
+    <item>
       <title>1.7.11 (202612260151)</title>
       <pubDate>Sat, 26 Dec 2026 02:08:27 +0000</pubDate>
       <sparkle:version>202612260151</sparkle:version>
