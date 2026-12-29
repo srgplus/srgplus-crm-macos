@@ -6,6 +6,17 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.7.13 (202612292257)</title>
+      <pubDate>Tue, 29 Dec 2026 23:21:00 +0000</pubDate>
+      <sparkle:version>202612292257</sparkle:version>
+      <sparkle:shortVersionString>1.7.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+**See who was on a call.** Every call now says who on your team called or answered, right under the call, and the transcript shows their name.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.7.13-202612292257/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="UubiqZHi5XB1peQ12KyRoB+fYqWGT0ESexIpODGwspuVUpVh/Ns7RsO1mZ32Rqjm7ftiY77SMdDuwFMA5ABKAQ==" length="63857185" />
+    </item>
+    <item>
       <title>1.7.12 (202612290611)</title>
       <pubDate>Tue, 29 Dec 2026 06:22:51 +0000</pubDate>
       <sparkle:version>202612290611</sparkle:version>
