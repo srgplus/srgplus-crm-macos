@@ -6,6 +6,19 @@
     <description>Updates of SRG+ CRM for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.7.14 (202612301718)</title>
+      <pubDate>Wed, 30 Dec 2026 17:40:53 +0000</pubDate>
+      <sparkle:version>202612301718</sparkle:version>
+      <sparkle:shortVersionString>1.7.14</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Deals: a new Filter button. Filter by stage, owner, contact, company, value, next step, last activity, created date, source or location.
+- Group deals by any of these, with a count and a sum for each group (table and list).
+- Save the filter, grouping, sort and layout as a view. Views now sit under their pipeline in the sidebar.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-crm-macos/releases/download/v1.7.14-202612301718/SRG-Plus-CRM.dmg" type="application/octet-stream" sparkle:edSignature="wnMFOLVrB/W1iM271NCThB6IPmN0Xi4z6wuunmKyi99XGKa0yTOEO66NmP832gYs+mK/y4EobnfgAgVpbqsxBQ==" length="64662870" />
+    </item>
+    <item>
       <title>1.7.13 (202612292257)</title>
       <pubDate>Tue, 29 Dec 2026 23:21:00 +0000</pubDate>
       <sparkle:version>202612292257</sparkle:version>
